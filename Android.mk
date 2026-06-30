@@ -2,7 +2,7 @@ LOCAL_PATH := $(realpath $(call my-dir))
 
 # Check Arch
 VALID_ARCH := 0
-ifeq ($(TARGET_ARCH_ABI),x86_64)
+ifeq ($(TARGET_ARCH_ABI),armeabi-v7a)
   VALID_ARCH := 1
 endif
 ifeq ($(TARGET_ARCH_ABI),arm64-v8a)
